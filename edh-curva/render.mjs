@@ -17,7 +17,7 @@ fs.mkdirSync(outDir, { recursive: true });
 // etapa visible en cada instante: [stageA, stageB, wipe]
 const WIPE = 0.75;
 function stageAt(t) {
-  const back = TL.intro.tSplit - 0.45; // arranca con el resultado final y vuelve a los colores planos
+  const back = TL.hook.tDio - 0.3; // arranca con el resultado final y vuelve a los colores planos
   if (t < back) return [12, null, 0]; if (t < back + 0.45) return [12, 0, (t - back) / 0.45];
   let st = 0; for (const s of TL.steps) { if (t >= s.t0 + WIPE) st = s.n; else if (t >= s.t0) { const x = (t - s.t0) / WIPE; return [s.n - 1, s.n, x * x * (3 - 2 * x)]; } }
   return [st, null, 0];

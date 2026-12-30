@@ -1,8 +1,8 @@
 # Copy del posteo — reel CURVA (EDH)
 
-Le pedimos a Claude un Fitito por la costa de Mar del Plata y salió con colores planos, como un jueguito de los 90.
+Le pediste a la IA un Need for Speed, pero con un Fitito. Te dio colores planos, como un jueguito de los 90.
 
-Lo que cambió todo no fue escribir más. Fueron 12 palabras técnicas, una por prompt:
+No le escribas «hacelo realista». Usá estas 12 palabras, una por prompt:
 
 1. Ruido procedural
 2. Mapa de normales

@@ -32,3 +32,6 @@ html,body{margin:0;background:#000;overflow:hidden}
 .end h1{font:900 150px/.95 Inter;letter-spacing:-.05em;margin:26px 0 34px}
 .end p{font:600 50px/1.2 Inter;letter-spacing:-.02em;margin:0;width:820px;color:#F0EFF5}
 .end .h{font:700 34px Inter;margin-top:70px;opacity:.9}
+
+.hook{top:400px;font-size:132px}
+.tacha{position:relative;white-space:nowrap;font-size:104px}.tacha i{position:absolute;left:0;top:54%;height:14px;background:#E63A8F;border-radius:7px;width:0}

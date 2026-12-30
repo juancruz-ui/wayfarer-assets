@@ -1,3 +1,4 @@
+// OJO: el gancho final (vo/hook.mp3, igual al del reel original) se ajustó a mano en timeline.json; este script genera la versión anterior.
 // arma timeline.json a partir de las duraciones reales de la locución
 import fs from 'fs'; import { execSync } from 'child_process';
 const TEMPO = 1.07, GAP = 0.32;
